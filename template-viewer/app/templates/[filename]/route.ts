@@ -6,6 +6,7 @@ const ALLOWED_FILES: Record<string, string> = {
   "orthopedic-homepage.html": "text/html; charset=utf-8",
   "orthopedic-homepage-option-2.html": "text/html; charset=utf-8",
   "orthopedic-homepage-option-3.html": "text/html; charset=utf-8",
+  "orthopedic-homepage-option-4.html": "text/html; charset=utf-8",
   "doctor-about.jpg": "image/jpeg",
 };
 

@@ -4,7 +4,7 @@ import { useState } from "react";
 import styles from "./page.module.css";
 
 type TemplateOption = {
-  id: "templete-1" | "templete-2" | "templete-3";
+  id: "templete-1" | "templete-2" | "templete-3" | "templete-4";
   label: string;
   filename: string;
   src: string;
@@ -28,6 +28,12 @@ const TEMPLATES: TemplateOption[] = [
     label: "Templete 3",
     filename: "orthopedic-homepage-option-3.html",
     src: "/templates/orthopedic-homepage-option-3.html",
+  },
+  {
+    id: "templete-4",
+    label: "Templete 4",
+    filename: "orthopedic-homepage-option-4.html",
+    src: "/templates/orthopedic-homepage-option-4.html",
   },
 ];
 
